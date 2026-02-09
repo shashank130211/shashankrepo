@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "description": "Mapping configuration for Excel to PPT automation",
+    "template_file": "templates/App_Final_Sample_Deck 6.pptx",
+    "excel_file": "data/App_ppt_macro_config.xlsm",
+    "output_file": "output/generated_ppt.pptx",
+    "last_updated": "2026-02-09"
+  },
+  "mappings": [
+    {
+      "id": "slide_0_assessment",
+      "slide_index": 0,
+      "elements": [
+        {
+          "type": "text",
+          "placeholder_index": 0,
+          "excel_sheet": "MainConfig",
+          "excel_cell": "A1",
+          "description": "Assessment Period"
+        }
+      ]
+    },
+    {
+      "id": "slide_1_title",
+      "slide_index": 1,
+      "elements": [
+        {
+          "type": "text",
+          "placeholder_index": 0,
+          "excel_sheet": "MainConfig",
+          "excel_cell": "A2",
+          "description": "Slide 1 Title"
+        },
+        {
+          "type": "text",
+          "placeholder_index": 1,
+          "excel_sheet": "MainConfig",
+          "excel_cell": "A3",
+          "description": "Slide 1 Subtitle 1"
+        },
+        {
+          "type": "text",
+          "placeholder_index": 2,
+          "excel_sheet": "MainConfig",
+          "excel_cell": "A4",
+          "description": "Slide 1 Subtitle 2"
+        }
+      ]
+    },
+    {
+      "id": "slide_2_content",
+      "slide_index": 2,
+      "elements": [
+        {
+          "type": "text",
+          "placeholder_index": 1,
+          "excel_sheet": "MainConfig",
+          "excel_cell": "A5",
+          "description": "Slide 2 Title"
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "excel_sheet": "Use 'MainConfig', 'Macro Instructions', or 'Master_sheet' - NOT 'Sheet1'",
+    "placeholder_index": "Physical order of text boxes on the slide (0 = first, 1 = second, etc.)",
+    "slide_index": "0-based indexing (0 = first slide, 1 = second slide, etc.)",
+    "cell_reference": "Excel cell format (A1, B2, C3, etc.)",
+    "type": "text for text content"
+  }
+}
